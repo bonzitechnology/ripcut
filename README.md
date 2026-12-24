@@ -1,3 +1,5 @@
+[![Support me on Ko-fi](https://storage.ko-fi.com/cdn/kofi3.png?v=3)](https://ko-fi.com/F4R628CDZE)
+
 # ripcut
 
 A fast Go implementation of the POSIX `cut` utility with enhanced multi-character delimiter support.
